@@ -1,0 +1,127 @@
+/* ==========================================================
+   Comparison — design comparison table (Module 3)
+   Table reads like a specification sheet: sticky first
+   column, mono figures, deviation highlighting.
+   ========================================================== */
+
+.comparison-wrap {
+  overflow-x: auto;
+  border: var(--border-hairline);
+  border-radius: var(--radius-md);
+  background-color: var(--color-panel);
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.comparison-table caption {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+  padding: var(--space-4) var(--space-5) var(--space-2);
+}
+
+.comparison-table thead th {
+  position: sticky;
+  top: 0;
+  background-color: var(--color-paper-alt);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-soft);
+  text-align: right;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: var(--border-strong);
+  white-space: nowrap;
+}
+
+.comparison-table thead th:first-child {
+  text-align: left;
+  position: sticky;
+  left: 0;
+  z-index: 2;
+}
+
+.comparison-table tbody th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--color-ink);
+  padding: var(--space-3) var(--space-4);
+  position: sticky;
+  left: 0;
+  background-color: var(--color-panel);
+  border-right: var(--border-hairline);
+}
+
+.comparison-table td {
+  text-align: right;
+  font-family: var(--font-mono);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: var(--border-hairline);
+  color: var(--color-ink);
+}
+
+.comparison-table tbody tr:hover td,
+.comparison-table tbody tr:hover th {
+  background-color: var(--color-paper-alt);
+}
+
+.comparison-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ---- Column highlighted as the "selected / baseline" design ---- */
+.comparison-table td.is-baseline,
+.comparison-table th.is-baseline {
+  background-color: rgba(31, 78, 121, 0.06);
+  border-left: 2px solid var(--color-navy);
+}
+
+/* ---- Deviation indicators ---- */
+.comparison-table td .delta {
+  display: inline-block;
+  margin-left: var(--space-2);
+  font-size: var(--text-xs);
+}
+
+.delta--favorable { color: var(--color-teal); }
+.delta--unfavorable { color: var(--color-signal); }
+
+/* ---- Row group label (e.g., "Hydrostatics", "Resistance & Power") ---- */
+.comparison-table tbody tr.group-label th {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-brass);
+  background-color: var(--color-paper);
+  padding-top: var(--space-4);
+}
+
+/* ---- Add / remove design actions above the table ---- */
+.comparison-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--space-5);
+  border-bottom: var(--border-hairline);
+}
+
+.comparison-toolbar__count {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-ink-soft);
+}
+
+@media (max-width: 640px) {
+  .comparison-table thead th,
+  .comparison-table td { padding: var(--space-2) var(--space-3); }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "case-fishing-boat-01",
+  "name": "Small Fishing Boat — Reference Case",
+  "description": "Reference parametric vessel used to demonstrate and validate the platform (Module 5). Represents a small displacement/semi-displacement fishing vessel with a fuller hull form. Principal parameters are representative of typical small fishing craft in this size class rather than measurements from a specific built vessel; see docs/validation/reference_data_comparison.md for validation against literature/reference data.",
+  "input": {
+    "lwl": 9.2,
+    "beam": 3.0,
+    "draft": 1.15,
+    "depth": 1.55,
+    "cb": 0.53,
+    "cp": 0.69,
+    "cm": 0.77,
+    "cwp": 0.81,
+    "displacement": 11200.0,
+    "designSpeed": 10.0,
+    "deadrise": 10.0,
+    "vesselType": "fishing",
+    "fuelCapacity": 550.0,
+    "specificFuelConsumption": 222.0,
+    "reserveFuelFraction": 0.15,
+    "verticalCenterOfGravity": 0.95
+  }
+}

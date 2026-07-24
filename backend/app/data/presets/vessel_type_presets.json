@@ -1,0 +1,68 @@
+[
+  {
+    "id": "survey",
+    "label": "Survey Vessel",
+    "description": "Small aluminum survey/support craft, semi-displacement to planing hull form, optimized for speed and sensor payload capacity.",
+    "defaults": {
+      "lwl": 12.0,
+      "beam": 3.4,
+      "draft": 1.0,
+      "depth": 1.7,
+      "cb": 0.42,
+      "cp": 0.63,
+      "cm": 0.68,
+      "cwp": 0.76,
+      "displacement": 9500.0,
+      "designSpeed": 22.0,
+      "deadrise": 16.0,
+      "vesselType": "survey",
+      "fuelCapacity": 900.0,
+      "specificFuelConsumption": 215.0,
+      "reserveFuelFraction": 0.10
+    }
+  },
+  {
+    "id": "fishing",
+    "label": "Fishing Boat",
+    "description": "Small displacement to semi-displacement fishing vessel, fuller hull form for cargo/catch capacity and seakeeping over speed.",
+    "defaults": {
+      "lwl": 9.5,
+      "beam": 3.1,
+      "draft": 1.2,
+      "depth": 1.6,
+      "cb": 0.52,
+      "cp": 0.68,
+      "cm": 0.76,
+      "cwp": 0.80,
+      "displacement": 11800.0,
+      "designSpeed": 11.0,
+      "deadrise": 12.0,
+      "vesselType": "fishing",
+      "fuelCapacity": 600.0,
+      "specificFuelConsumption": 220.0,
+      "reserveFuelFraction": 0.15
+    }
+  },
+  {
+    "id": "asv",
+    "label": "Autonomous Surface Vessel",
+    "description": "Small unmanned planing hull, lightweight construction, optimized for endurance and low crew/payload weight.",
+    "defaults": {
+      "lwl": 6.0,
+      "beam": 1.8,
+      "draft": 0.5,
+      "depth": 0.9,
+      "cb": 0.40,
+      "cp": 0.60,
+      "cm": 0.65,
+      "cwp": 0.74,
+      "displacement": 1200.0,
+      "designSpeed": 18.0,
+      "deadrise": 18.0,
+      "vesselType": "asv",
+      "fuelCapacity": 120.0,
+      "specificFuelConsumption": 230.0,
+      "reserveFuelFraction": 0.10
+    }
+  }
+]

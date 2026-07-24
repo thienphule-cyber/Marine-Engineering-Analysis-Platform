@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — Marine Engineering Analysis Platform</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/charts.css">
+</head>
+<body data-page="dashboard">
+  <div class="app-shell">
+
+    <header class="site-header">
+      <div class="site-header__bar">
+        <div class="brand">
+          <span class="brand__mark">M.E.A.P.</span>
+          <span class="brand__name">Marine Engineering Analysis Platform</span>
+        </div>
+        <nav class="site-nav">
+          <a href="index.html" aria-current="page">Dashboard</a>
+          <a href="analysis.html">Analysis</a>
+          <a href="comparison.html">Comparison</a>
+          <a href="report.html">Reports</a>
+          <a href="case-study.html">Case Studies</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-main">
+      <div class="container">
+        <div class="page-header">
+          <div class="page-header__eyebrow">Overview</div>
+          <h1 class="page-header__title">Design Dashboard</h1>
+          <p class="page-header__subtitle">
+            Preliminary engineering results for the active vessel design — hydrostatics, stability, resistance &amp; power, and weight estimation.
+          </p>
+        </div>
+
+        <div class="waterline"></div>
+
+        <div class="dashboard-grid">
+          <!-- Populated by js/components/dashboard.js via app.js -->
+          <div class="waterline waterline--loading" role="status" aria-label="Loading dashboard"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      Marine Engineering Analysis Platform — Preliminary Design Tool for Small Vessels
+    </footer>
+
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

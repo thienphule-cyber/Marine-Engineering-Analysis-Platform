@@ -1,0 +1,121 @@
+/* ==========================================================
+   Charts — containers, legends, axis styling for
+   Hydrostatic / GZ curve / Resistance / Comparison charts.
+   Chart drawing itself is handled by JS (canvas/SVG); this
+   file styles the surrounding chrome so every chart panel
+   reads consistently, like plates in a technical report.
+   ========================================================== */
+
+.chart-panel {
+  background-color: var(--color-panel);
+  border: var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+}
+
+.chart-panel__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.chart-panel__title {
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+.chart-panel__subtitle {
+  font-size: var(--text-xs);
+  color: var(--color-ink-soft);
+  margin-top: var(--space-1);
+}
+
+.chart-panel__figure-id {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-brass);
+  white-space: nowrap;
+}
+
+.chart-canvas-wrap {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  min-height: 280px;
+}
+
+.chart-canvas-wrap canvas,
+.chart-canvas-wrap svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ---- Legend ---- */
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+  padding-top: var(--space-3);
+  border-top: var(--border-hairline);
+}
+
+.chart-legend__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-ink-soft);
+}
+
+.chart-legend__swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.chart-legend__swatch--navy   { background-color: var(--color-navy); }
+.chart-legend__swatch--teal   { background-color: var(--color-teal); }
+.chart-legend__swatch--brass  { background-color: var(--color-brass); }
+.chart-legend__swatch--signal { background-color: var(--color-signal); }
+
+/* ---- Axis / gridline color hooks (referenced by JS chart config) ---- */
+:root {
+  --chart-grid-color: var(--color-line);
+  --chart-axis-color: var(--color-ink-soft);
+  --chart-series-1: var(--color-navy);
+  --chart-series-2: var(--color-teal);
+  --chart-series-3: var(--color-brass);
+  --chart-series-alert: var(--color-signal);
+}
+
+/* ---- Readout box: hover/crosshair value display ---- */
+.chart-readout {
+  position: absolute;
+  pointer-events: none;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  background-color: var(--color-ink);
+  color: var(--color-panel);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.1s ease;
+}
+
+.chart-readout.is-visible { opacity: 1; }
+
+/* ---- Multi-chart grid (e.g., analysis page with several plots) ---- */
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5);
+}
+
+@media (max-width: 900px) {
+  .chart-grid { grid-template-columns: 1fr; }
+}

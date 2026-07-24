@@ -1,0 +1,23 @@
+{
+  "id": "case-survey-vessel-01",
+  "name": "Small Survey Vessel — Reference Case",
+  "description": "Reference parametric vessel used to demonstrate and validate the platform (Module 5). Represents a small aluminum survey/support craft in the semi-displacement to planing regime. Principal parameters are representative of typical small survey craft in this size class rather than measurements from a specific built vessel; see docs/validation/reference_data_comparison.md for validation against literature/reference data.",
+  "input": {
+    "lwl": 11.5,
+    "beam": 3.3,
+    "draft": 0.95,
+    "depth": 1.65,
+    "cb": 0.43,
+    "cp": 0.64,
+    "cm": 0.69,
+    "cwp": 0.77,
+    "displacement": 8900.0,
+    "designSpeed": 20.0,
+    "deadrise": 15.0,
+    "vesselType": "survey",
+    "fuelCapacity": 850.0,
+    "specificFuelConsumption": 215.0,
+    "reserveFuelFraction": 0.10,
+    "verticalCenterOfGravity": 1.05
+  }
+}

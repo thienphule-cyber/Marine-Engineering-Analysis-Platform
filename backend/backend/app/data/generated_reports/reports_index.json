@@ -1,0 +1,250 @@
+{
+  "57d219d0-7381-4cd9-8809-4242138856a5": {
+    "reportId": "57d219d0-7381-4cd9-8809-4242138856a5",
+    "designId": "test-design-01",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:07:28.981445+00:00",
+    "downloadUrl": "/reports/files/technical_report_test-design-01_f788591e.pdf"
+  },
+  "8bcae90e-d1ad-4f35-8432-383d63398efb": {
+    "reportId": "8bcae90e-d1ad-4f35-8432-383d63398efb",
+    "designId": "test-design-01",
+    "type": "Engineering Summary",
+    "format": "docx",
+    "createdAt": "2026-07-23T10:07:28.999662+00:00",
+    "downloadUrl": "/reports/files/engineering_summary_test-design-01_214a5f52.docx"
+  },
+  "d820d14c-069e-4dd0-ace0-130f205a324c": {
+    "reportId": "d820d14c-069e-4dd0-ace0-130f205a324c",
+    "designId": "test-design-01",
+    "type": "Design Sheet",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:07:29.003141+00:00",
+    "downloadUrl": "/reports/files/design_sheet_test-design-01_a40b8140.pdf"
+  },
+  "e9303276-4859-4d34-80ab-edc20c40c499": {
+    "reportId": "e9303276-4859-4d34-80ab-edc20c40c499",
+    "designId": "test-design-01",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:07:29.006503+00:00",
+    "downloadUrl": "/reports/files/technical_report_test-design-01_4958abcc.pdf"
+  },
+  "c00098e8-4b86-4656-83f1-090c58568396": {
+    "reportId": "c00098e8-4b86-4656-83f1-090c58568396",
+    "designId": "test-design-01",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:07:29.033000+00:00",
+    "downloadUrl": "/reports/files/technical_report_test-design-01_30a2ca57.pdf"
+  },
+  "f1ecbebb-bf6e-4543-83a5-953bcf8a80ac": {
+    "reportId": "f1ecbebb-bf6e-4543-83a5-953bcf8a80ac",
+    "designId": "test-design-01",
+    "type": "Design Sheet",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:07:29.034209+00:00",
+    "downloadUrl": "/reports/files/design_sheet_test-design-01_ebe7daee.pdf"
+  },
+  "00e7e1f6-769c-4141-a8b0-2714fa925884": {
+    "reportId": "00e7e1f6-769c-4141-a8b0-2714fa925884",
+    "designId": "comparison",
+    "type": "Comparison Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:07:29.037074+00:00",
+    "downloadUrl": "/reports/files/comparison_report_f57d6f1e.pdf"
+  },
+  "15a9b96d-7ce2-4135-b315-ce45fb9fc058": {
+    "reportId": "15a9b96d-7ce2-4135-b315-ce45fb9fc058",
+    "designId": "test-design-01",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:09:33.741265+00:00",
+    "downloadUrl": "/reports/files/technical_report_test-design-01_1e9dffa8.pdf"
+  },
+  "ccd637f6-7b64-4daf-9eb2-bd336359ecca": {
+    "reportId": "ccd637f6-7b64-4daf-9eb2-bd336359ecca",
+    "designId": "test-design-01",
+    "type": "Engineering Summary",
+    "format": "docx",
+    "createdAt": "2026-07-23T10:09:33.763902+00:00",
+    "downloadUrl": "/reports/files/engineering_summary_test-design-01_ef0c5f48.docx"
+  },
+  "4f980ad0-109a-4eea-a232-f7c2bbc4a9c3": {
+    "reportId": "4f980ad0-109a-4eea-a232-f7c2bbc4a9c3",
+    "designId": "test-design-01",
+    "type": "Design Sheet",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:09:33.775102+00:00",
+    "downloadUrl": "/reports/files/design_sheet_test-design-01_3e5e9f01.pdf"
+  },
+  "430ddfd8-869c-447f-bd9c-0551786cc04e": {
+    "reportId": "430ddfd8-869c-447f-bd9c-0551786cc04e",
+    "designId": "test-design-01",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:09:33.780297+00:00",
+    "downloadUrl": "/reports/files/technical_report_test-design-01_40ffb8cb.pdf"
+  },
+  "3e3808e8-39b1-4b8d-a64b-7fc5755279bf": {
+    "reportId": "3e3808e8-39b1-4b8d-a64b-7fc5755279bf",
+    "designId": "test-design-01",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:09:33.784290+00:00",
+    "downloadUrl": "/reports/files/technical_report_test-design-01_2a7e2046.pdf"
+  },
+  "66bfd276-80ef-45ab-b15a-f0fcdda35885": {
+    "reportId": "66bfd276-80ef-45ab-b15a-f0fcdda35885",
+    "designId": "test-design-01",
+    "type": "Design Sheet",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:09:33.785453+00:00",
+    "downloadUrl": "/reports/files/design_sheet_test-design-01_0d4e84b9.pdf"
+  },
+  "c401def2-439f-4e36-b0a5-5dabd77c6770": {
+    "reportId": "c401def2-439f-4e36-b0a5-5dabd77c6770",
+    "designId": "comparison",
+    "type": "Comparison Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:09:33.789478+00:00",
+    "downloadUrl": "/reports/files/comparison_report_bb90ea06.pdf"
+  },
+  "1c0cb07a-d777-4d0b-8e05-be916ead70bb": {
+    "reportId": "1c0cb07a-d777-4d0b-8e05-be916ead70bb",
+    "designId": "test-design-01",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:10:35.376961+00:00",
+    "downloadUrl": "/reports/files/technical_report_test-design-01_111c1308.pdf"
+  },
+  "7508f812-7cc0-4e4d-aa38-e48ceb96c524": {
+    "reportId": "7508f812-7cc0-4e4d-aa38-e48ceb96c524",
+    "designId": "test-design-01",
+    "type": "Engineering Summary",
+    "format": "docx",
+    "createdAt": "2026-07-23T10:10:35.396349+00:00",
+    "downloadUrl": "/reports/files/engineering_summary_test-design-01_c0cea4c0.docx"
+  },
+  "04bb0e9c-16b6-4d83-b847-3d569abe0c20": {
+    "reportId": "04bb0e9c-16b6-4d83-b847-3d569abe0c20",
+    "designId": "test-design-01",
+    "type": "Design Sheet",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:10:35.399674+00:00",
+    "downloadUrl": "/reports/files/design_sheet_test-design-01_a898328a.pdf"
+  },
+  "05dc21bb-e359-4a1b-9d74-effbf671b4ac": {
+    "reportId": "05dc21bb-e359-4a1b-9d74-effbf671b4ac",
+    "designId": "test-design-01",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:10:35.403397+00:00",
+    "downloadUrl": "/reports/files/technical_report_test-design-01_3c1d71ae.pdf"
+  },
+  "fa0fda78-2355-4b56-92c8-394308176af9": {
+    "reportId": "fa0fda78-2355-4b56-92c8-394308176af9",
+    "designId": "test-design-01",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:10:35.407640+00:00",
+    "downloadUrl": "/reports/files/technical_report_test-design-01_19b35582.pdf"
+  },
+  "b65f98d5-368b-448b-9871-510a22de2250": {
+    "reportId": "b65f98d5-368b-448b-9871-510a22de2250",
+    "designId": "test-design-01",
+    "type": "Design Sheet",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:10:35.409068+00:00",
+    "downloadUrl": "/reports/files/design_sheet_test-design-01_5d402b0a.pdf"
+  },
+  "a4ef2bb2-1715-499c-a3a4-146ac2e79610": {
+    "reportId": "a4ef2bb2-1715-499c-a3a4-146ac2e79610",
+    "designId": "comparison",
+    "type": "Comparison Report",
+    "format": "pdf",
+    "createdAt": "2026-07-23T10:10:35.412756+00:00",
+    "downloadUrl": "/reports/files/comparison_report_98f9aae4.pdf"
+  },
+  "824584ca-e2d6-42bb-ad84-acc6be7e944e": {
+    "reportId": "824584ca-e2d6-42bb-ad84-acc6be7e944e",
+    "designId": "773938a7-0650-412c-8284-006ffd5517bc",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:29:07.308646+00:00",
+    "downloadUrl": "/reports/files/technical_report_773938a7-0650-412c-8284-006ffd5517bc_2fbe2ee1.pdf"
+  },
+  "9c66d425-fdd0-4c2d-9ad4-238351df8c25": {
+    "reportId": "9c66d425-fdd0-4c2d-9ad4-238351df8c25",
+    "designId": "4194ca1a-594c-4e48-9c31-ea41ec5cd353",
+    "type": "Engineering Summary",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:31:53.409932+00:00",
+    "downloadUrl": "/reports/files/engineering_summary_4194ca1a-594c-4e48-9c31-ea41ec5cd353_e1543775.pdf"
+  },
+  "eb3ba711-b56f-4a54-9171-91a452ec0d53": {
+    "reportId": "eb3ba711-b56f-4a54-9171-91a452ec0d53",
+    "designId": "4194ca1a-594c-4e48-9c31-ea41ec5cd353",
+    "type": "Design Sheet",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:31:55.578851+00:00",
+    "downloadUrl": "/reports/files/design_sheet_4194ca1a-594c-4e48-9c31-ea41ec5cd353_f8ad844e.pdf"
+  },
+  "40dd90d0-005f-4e13-bb66-0206373e695b": {
+    "reportId": "40dd90d0-005f-4e13-bb66-0206373e695b",
+    "designId": "773938a7-0650-412c-8284-006ffd5517bc",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:32:01.793768+00:00",
+    "downloadUrl": "/reports/files/technical_report_773938a7-0650-412c-8284-006ffd5517bc_0cacef45.pdf"
+  },
+  "f8eecf4e-4d71-4ee9-a3e7-9f7c70063158": {
+    "reportId": "f8eecf4e-4d71-4ee9-a3e7-9f7c70063158",
+    "designId": "4194ca1a-594c-4e48-9c31-ea41ec5cd353",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:32:04.706761+00:00",
+    "downloadUrl": "/reports/files/technical_report_4194ca1a-594c-4e48-9c31-ea41ec5cd353_92f1844b.pdf"
+  },
+  "071e8ce6-3c75-4cde-9dce-4c3c1fc6cce9": {
+    "reportId": "071e8ce6-3c75-4cde-9dce-4c3c1fc6cce9",
+    "designId": "4194ca1a-594c-4e48-9c31-ea41ec5cd353",
+    "type": "Engineering Summary",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:32:17.324292+00:00",
+    "downloadUrl": "/reports/files/engineering_summary_4194ca1a-594c-4e48-9c31-ea41ec5cd353_4266299d.pdf"
+  },
+  "66042c64-e6a8-4c40-8dda-13e5a794945c": {
+    "reportId": "66042c64-e6a8-4c40-8dda-13e5a794945c",
+    "designId": "4194ca1a-594c-4e48-9c31-ea41ec5cd353",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:32:37.160978+00:00",
+    "downloadUrl": "/reports/files/technical_report_4194ca1a-594c-4e48-9c31-ea41ec5cd353_2ad48656.pdf"
+  },
+  "8e94b419-cfff-498a-8b82-745398d38ef1": {
+    "reportId": "8e94b419-cfff-498a-8b82-745398d38ef1",
+    "designId": "43b23167-9c50-417d-97e1-cbd07ae2e8c0",
+    "type": "Technical Report",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:35:58.770919+00:00",
+    "downloadUrl": "/reports/files/technical_report_43b23167-9c50-417d-97e1-cbd07ae2e8c0_411397dd.pdf"
+  },
+  "fcc1510e-bfcf-45f4-8c4c-9990a613e70c": {
+    "reportId": "fcc1510e-bfcf-45f4-8c4c-9990a613e70c",
+    "designId": "43b23167-9c50-417d-97e1-cbd07ae2e8c0",
+    "type": "Engineering Summary",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:36:04.803182+00:00",
+    "downloadUrl": "/reports/files/engineering_summary_43b23167-9c50-417d-97e1-cbd07ae2e8c0_f0cfecfe.pdf"
+  },
+  "d0df1473-cb01-4607-8e6d-4346512e88c8": {
+    "reportId": "d0df1473-cb01-4607-8e6d-4346512e88c8",
+    "designId": "dff6392e-6272-48b2-811d-2448b58b641c",
+    "type": "Design Sheet",
+    "format": "pdf",
+    "createdAt": "2026-07-24T04:36:09.710448+00:00",
+    "downloadUrl": "/reports/files/design_sheet_dff6392e-6272-48b2-811d-2448b58b641c_9d628aff.pdf"
+  }
+}
